@@ -1,0 +1,848 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Name | Engineering Portfolio</title>
+  <meta name="description" content="Portfolio of mechanical and electromechanical design projects.">
+  <script>document.documentElement.className += " js";</script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#home">Skip to content</a>
+<div id="progress" aria-hidden="true"></div>
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="#home">Your Name<small>[Your title]</small></a>
+    <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false" aria-controls="menu">&#9776;</button>
+    <ul class="nav-links" id="menu">
+      <li class="nav-ind" aria-hidden="true"></li>
+      <li><a href="#home"><span class="n">01</span>Home</a></li>
+      <li><a href="#experience"><span class="n">02</span>Experience</a></li>
+      <li><a href="#education"><span class="n">03</span>Education</a></li>
+      <li><a href="#skills"><span class="n">04</span>Skills</a></li>
+      <li><a href="#projects"><span class="n">05</span>Projects</a></li>
+      <li><a href="#contact"><span class="n">06</span>Contact</a></li>
+    </ul>
+    <div class="side-foot">
+      <a class="btn btn-primary" href="assets/resume.pdf">Download CV</a>
+      <span>&copy; 2026 Your Name</span>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ===================== HOME ===================== -->
+<section id="home" class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="hello" data-reveal="up">Hi! I&rsquo;m</p>
+      <h1 data-reveal="up" style="--d:.1s">[Your Name]</h1>
+      <p class="role" data-reveal="up" style="--d:.2s"><span id="typed" class="typed" data-words="[Job title one]|[Job title two]|[Job title three]"></span><span class="caret" aria-hidden="true"></span></p>
+      <p class="bio" data-reveal="up" style="--d:.3s">[Two or three sentences: who you are, what you design, and what you are looking for.]</p>
+      <div class="btn-row" data-reveal="up" style="--d:.4s">
+        <a class="btn btn-primary" href="assets/resume.pdf">Download CV</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/your-handle">LinkedIn</a>
+      </div>
+    </div>
+    <div class="portrait" data-reveal="zoom" style="--d:.2s">
+      <!-- Replace with: <img src="assets/images/portrait.jpg" alt="Your Name"> -->
+      <div class="ph">[Portrait photo]</div>
+    </div>
+  </div>
+  <a class="scroll-cue" href="#experience" aria-label="Scroll to experience"></a>
+</section>
+
+<!-- ===================== EXPERIENCE ===================== -->
+<section id="experience" class="section alt">
+  <div class="wrap">
+    <div class="section-head" data-reveal="up">
+      <p class="eyebrow">Where I&rsquo;ve worked</p>
+      <h2>Experience</h2>
+      <div class="bar"></div>
+    </div>
+    <ol class="timeline">
+
+        <li class="t-item" data-reveal="left">
+          <div class="t-card">
+            <div class="when">[Mon YYYY &ndash; Mon YYYY]</div>
+            <h3>[Role title]</h3>
+            <div class="org">[Organization]</div>
+            <ul>
+              <li>[Action verb + what you did + result]</li>
+              <li>[Action verb + what you did + result]</li>
+            </ul>
+            <ul class="tags"><li>[Skill]</li><li>[Skill]</li><li>[Skill]</li></ul>
+          </div>
+        </li>
+
+        <li class="t-item" data-reveal="right">
+          <div class="t-card">
+            <div class="when">[Mon YYYY &ndash; Mon YYYY]</div>
+            <h3>[Role title]</h3>
+            <div class="org">[Organization]</div>
+            <ul>
+              <li>[Action verb + what you did + result]</li>
+              <li>[Action verb + what you did + result]</li>
+            </ul>
+            <ul class="tags"><li>[Skill]</li><li>[Skill]</li><li>[Skill]</li></ul>
+          </div>
+        </li>
+
+        <li class="t-item" data-reveal="left">
+          <div class="t-card">
+            <div class="when">[Mon YYYY &ndash; Mon YYYY]</div>
+            <h3>[Role title]</h3>
+            <div class="org">[Organization]</div>
+            <ul>
+              <li>[Action verb + what you did + result]</li>
+              <li>[Action verb + what you did + result]</li>
+            </ul>
+            <ul class="tags"><li>[Skill]</li><li>[Skill]</li><li>[Skill]</li></ul>
+          </div>
+        </li>
+
+        <li class="t-item" data-reveal="right">
+          <div class="t-card">
+            <div class="when">[Mon YYYY &ndash; Mon YYYY]</div>
+            <h3>[Role title]</h3>
+            <div class="org">[Organization]</div>
+            <ul>
+              <li>[Action verb + what you did + result]</li>
+              <li>[Action verb + what you did + result]</li>
+            </ul>
+            <ul class="tags"><li>[Skill]</li><li>[Skill]</li><li>[Skill]</li></ul>
+          </div>
+        </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ===================== EDUCATION ===================== -->
+<section id="education" class="section">
+  <div class="wrap">
+    <div class="section-head" data-reveal="up">
+      <p class="eyebrow">Where I&rsquo;ve studied</p>
+      <h2>Education</h2>
+      <div class="bar"></div>
+    </div>
+    <div class="edu-wrap">
+
+        <article class="edu-card" data-reveal="up">
+          <div class="when">[Mon YYYY &ndash; Mon YYYY]</div>
+          <h3>[Degree and major]</h3>
+          <div class="org">[University, location] &middot; [GPA or honors]</div>
+          <p>[One line: concentration, thesis, or senior design project.]</p>
+          <button class="collapse-btn" aria-expanded="false" aria-controls="edu1">
+            <span>Relevant coursework</span><span class="chev" aria-hidden="true">&#9662;</span>
+          </button>
+          <div class="collapse" id="edu1"><div>
+            <ul><li>[Course]</li><li>[Course]</li><li>[Course]</li><li>[Course]</li><li>[Course]</li><li>[Course]</li></ul>
+          </div></div>
+        </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SKILLS ===================== -->
+<section id="skills" class="section alt">
+  <div class="wrap">
+    <div class="section-head" data-reveal="up">
+      <p class="eyebrow">What I work with</p>
+      <h2>Skills</h2>
+      <div class="bar"></div>
+    </div>
+    <div class="skills-grid">
+
+        <div class="skill-box" data-reveal="left">
+          <h3>Design &amp; Simulation</h3>
+          <ul class="skill-list" data-stagger="0.08">
+            <li class="skill" data-reveal="zoom"><span class="ico">+</span>[Skill]</li>
+            <li class="skill" data-reveal="zoom"><span class="ico">+</span>[Skill]</li>
+            <li class="skill" data-reveal="zoom"><span class="ico">+</span>[Skill]</li>
+            <li class="skill" data-reveal="zoom"><span class="ico">+</span>[Skill]</li>
+          </ul>
+        </div>
+
+        <div class="skill-box" data-reveal="right">
+          <h3>Electronics &amp; Prototyping</h3>
+          <ul class="skill-list" data-stagger="0.08">
+            <li class="skill" data-reveal="zoom"><span class="ico">+</span>[Skill]</li>
+            <li class="skill" data-reveal="zoom"><span class="ico">+</span>[Skill]</li>
+            <li class="skill" data-reveal="zoom"><span class="ico">+</span>[Skill]</li>
+            <li class="skill" data-reveal="zoom"><span class="ico">+</span>[Skill]</li>
+          </ul>
+        </div>
+
+        <div class="skill-box" data-reveal="left">
+          <h3>Coding &amp; Software</h3>
+          <ul class="skill-list" data-stagger="0.08">
+            <li class="skill" data-reveal="zoom"><span class="ico">+</span>[Skill]</li>
+            <li class="skill" data-reveal="zoom"><span class="ico">+</span>[Skill]</li>
+            <li class="skill" data-reveal="zoom"><span class="ico">+</span>[Skill]</li>
+            <li class="skill" data-reveal="zoom"><span class="ico">+</span>[Skill]</li>
+          </ul>
+        </div>
+
+        <div class="skill-box" data-reveal="right">
+          <h3>Languages &amp; Other</h3>
+          <ul class="skill-list" data-stagger="0.08">
+            <li class="skill" data-reveal="zoom"><span class="ico">+</span>[Skill]</li>
+            <li class="skill" data-reveal="zoom"><span class="ico">+</span>[Skill]</li>
+            <li class="skill" data-reveal="zoom"><span class="ico">+</span>[Skill]</li>
+            <li class="skill" data-reveal="zoom"><span class="ico">+</span>[Skill]</li>
+          </ul>
+        </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PROJECTS ===================== -->
+<section id="projects" class="section">
+  <div class="wrap">
+    <div class="section-head" data-reveal="up">
+      <p class="eyebrow">What I&rsquo;ve built</p>
+      <h2>Projects</h2>
+      <div class="bar"></div>
+      <p>[One sentence on what ties these projects together.] Select a project to see the full write-up.</p>
+    </div>
+    <div class="proj-grid" data-stagger="0.12">
+
+        <article class="proj-card" data-reveal="up">
+          <div class="media r-4x3"><div class="ph">[EMG-Controlled Assistive Gripper image]</div></div>
+          <div class="proj-body">
+            <div class="when">[Mon YYYY]</div>
+            <h3>EMG-Controlled Assistive Gripper</h3>
+            <p>Develop a device that reads muscle EMG signals to control a motorized grasping device.</p>
+            <button class="btn btn-ghost" data-open="p-emg-gripper">View details</button>
+          </div>
+        </article>
+        <article class="proj-card" data-reveal="up">
+          <div class="media r-4x3"><div class="ph">[Wearable Safety Tracking Device image]</div></div>
+          <div class="proj-body">
+            <div class="when">[Mon YYYY]</div>
+            <h3>Wearable Safety Tracking Device</h3>
+            <p>[One-line outcome]</p>
+            <button class="btn btn-ghost" data-open="p-safety-tracker">View details</button>
+          </div>
+        </article>
+        <article class="proj-card" data-reveal="up">
+          <div class="media r-4x3"><div class="ph">[Helping Hand Project image]</div></div>
+          <div class="proj-body">
+            <div class="when">[Mon YYYY]</div>
+            <h3>Helping Hand Project</h3>
+            <p>[One-line outcome]</p>
+            <button class="btn btn-ghost" data-open="p-helping-hand">View details</button>
+          </div>
+        </article>
+        <article class="proj-card" data-reveal="up">
+          <div class="media r-4x3"><div class="ph">[Pulse Oximeter image]</div></div>
+          <div class="proj-body">
+            <div class="when">[Mon YYYY]</div>
+            <h3>Pulse Oximeter</h3>
+            <p>[One-line outcome]</p>
+            <button class="btn btn-ghost" data-open="p-pulse-oximeter">View details</button>
+          </div>
+        </article>
+        <article class="proj-card" data-reveal="up">
+          <div class="media r-4x3"><div class="ph">[Hands-Free Racket Holder image]</div></div>
+          <div class="proj-body">
+            <div class="when">[Mon YYYY]</div>
+            <h3>Hands-Free Racket Holder</h3>
+            <p>[One-line outcome]</p>
+            <button class="btn btn-ghost" data-open="p-racket-holder">View details</button>
+          </div>
+        </article>
+        <article class="proj-card" data-reveal="up">
+          <div class="media r-4x3"><div class="ph">[Painting Pen-Plotter for Children with Upper-Limb Differences image]</div></div>
+          <div class="proj-body">
+            <div class="when">[Mon YYYY]</div>
+            <h3>Painting Pen-Plotter for Children with Upper-Limb Differences</h3>
+            <p>[One-line outcome]</p>
+            <button class="btn btn-ghost" data-open="p-pen-plotter">View details</button>
+          </div>
+        </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTACT ===================== -->
+<section id="contact" class="section alt">
+  <div class="wrap">
+    <div class="section-head" data-reveal="up">
+      <p class="eyebrow">Let&rsquo;s talk</p>
+      <h2>Get in Touch</h2>
+      <div class="bar"></div>
+      <p>[One line inviting the reader to reach out.]</p>
+    </div>
+    <div class="contact-grid">
+      <div class="c-card" data-reveal="left">
+        <h3>Contact details</h3>
+        <ul class="c-list">
+          <li><span class="ico" aria-hidden="true">@</span><div><small>Email</small><a href="mailto:you@example.com">you@example.com</a></div></li>
+          <li><span class="ico" aria-hidden="true">in</span><div><small>LinkedIn</small><a href="https://www.linkedin.com/in/your-handle">linkedin.com/in/your-handle</a></div></li>
+          <li><span class="ico" aria-hidden="true">#</span><div><small>Location</small>[City, State]</div></li>
+        </ul>
+      </div>
+      <div class="c-card" data-reveal="right">
+        <h3>Say hello</h3>
+        <p>[Short note: what you are looking for and when you are available.]</p>
+        <div class="btn-row" style="margin-top:8px">
+          <a class="btn btn-primary" href="mailto:you@example.com">Email me</a>
+          <a class="btn btn-ghost" href="assets/resume.pdf">Download CV</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">&copy; 2026 Your Name &middot; Built with plain HTML, CSS and JavaScript</div>
+</footer>
+
+<button class="to-top" aria-label="Back to top">&uarr;</button>
+
+<!-- ===================== PROJECT DETAIL WINDOWS ===================== -->
+
+<dialog class="proj" id="p-emg-gripper" aria-labelledby="p-emg-gripper-t">
+  <div class="dlg-head">
+    <h3 id="p-emg-gripper-t">EMG-Controlled Assistive Gripper</h3>
+    <button class="dlg-close" data-close aria-label="Close project details">&times;</button>
+  </div>
+  <div class="dlg-body">
+
+    <dl class="meta">
+      <div><dt>Role</dt><dd>[Your role]</dd></div>
+      <div><dt>Team</dt><dd>[Team size]</dd></div>
+      <div><dt>Timeline</dt><dd>[Dates]</dd></div>
+      <div><dt>Tools</dt><dd>[SolidWorks, ...]</dd></div>
+    </dl>
+
+    <!-- Order: inverted pyramid. Summary and results first, technical detail last. -->
+    <div class="dsec">
+      <h4>Executive summary</h4>
+      <p class="lead">Develop a device that reads muscle EMG signals to control a motorized grasping device.</p>
+      <div class="media r-16x9"><div class="ph">[Finished prototype photo]</div></div>
+      <p class="caption">[Caption: what the reader is looking at]</p>
+    </div>
+
+    <div class="dsec">
+      <h4>Results &amp; outcomes</h4>
+      <ul>
+        <li>[Measured result, e.g. accuracy, grip force, response time]</li>
+        <li>[User feedback or test outcome]</li>
+        <li>[What did not work, and what you would change next]</li>
+      </ul>
+      <div class="gallery">
+        <figure><div class="media r-4x3"><div class="ph">[Test result or plot]</div></div><figcaption class="caption">[Caption]</figcaption></figure>
+        <figure><div class="media r-4x3"><div class="ph">[Testing or demo photo]</div></div><figcaption class="caption">[Caption]</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="dsec">
+      <h4>Experience, learnings &amp; skills</h4>
+      <ul>
+        <li>[I designed ...]</li>
+        <li>[I analyzed ...]</li>
+        <li>[I built and tested ...]</li>
+      </ul>
+      <ul class="tags"><li>[Skill]</li><li>[Skill]</li><li>[Skill]</li></ul>
+      <p style="margin-top:14px">[What you learned and how it made you a better engineer.]</p>
+    </div>
+
+    <div class="dsec">
+      <h4>Motivation</h4>
+      <p>[What was the objective? Who does it help? Why does it matter?]</p>
+      <p>[Constraints: team size, budget, timeline.]</p>
+    </div>
+
+    <div class="dsec">
+      <h4>Technical details</h4>
+
+      <h5>CAD models</h5>
+      <div class="gallery">
+        <figure><div class="media r-4x3"><div class="ph">[CAD isometric view]</div></div><figcaption class="caption">[Caption]</figcaption></figure>
+        <figure><div class="media r-4x3"><div class="ph">[Exploded or section view]</div></div><figcaption class="caption">[Caption]</figcaption></figure>
+      </div>
+
+      <h5>Engineering drawings</h5>
+      <div class="gallery">
+        <figure><div class="media r-4x3"><div class="ph">[Drawing 1: part name]</div></div><figcaption class="caption">[Caption: key dimensions]</figcaption></figure>
+        <figure><div class="media r-4x3"><div class="ph">[Drawing 2: assembly]</div></div><figcaption class="caption">[Caption]</figcaption></figure>
+      </div>
+
+      <h5>Bill of materials</h5>
+      <div class="table-scroll">
+        <table class="bom">
+          <thead><tr><th>Item</th><th>Qty</th><th>Supplier / part no.</th><th class="num">Cost</th></tr></thead>
+          <tbody>
+            <tr><td>[Part name]</td><td>[0]</td><td>[Supplier, part number]</td><td class="num">[$0.00]</td></tr>
+            <tr><td>[Part name]</td><td>[0]</td><td>[Supplier, part number]</td><td class="num">[$0.00]</td></tr>
+            <tr><td>[Part name]</td><td>[0]</td><td>[Supplier, part number]</td><td class="num">[$0.00]</td></tr>
+          </tbody>
+          <tfoot><tr><td colspan="3">Total</td><td class="num">[$0.00]</td></tr></tfoot>
+        </table>
+      </div>
+
+      <h5>Code samples</h5>
+      <!-- Keep to 15 to 30 lines. Delete this block if the project has no code. -->
+<pre class="code"><code>// [Paste a short, commented excerpt here]</code></pre>
+      <p class="caption">[One line on what the code does.] <a href="https://github.com/your-username/your-repo">Full code on GitHub</a></p>
+    </div>
+
+  </div>
+</dialog>
+
+<dialog class="proj" id="p-safety-tracker" aria-labelledby="p-safety-tracker-t">
+  <div class="dlg-head">
+    <h3 id="p-safety-tracker-t">Wearable Safety Tracking Device</h3>
+    <button class="dlg-close" data-close aria-label="Close project details">&times;</button>
+  </div>
+  <div class="dlg-body">
+
+    <dl class="meta">
+      <div><dt>Role</dt><dd>[Your role]</dd></div>
+      <div><dt>Team</dt><dd>[Team size]</dd></div>
+      <div><dt>Timeline</dt><dd>[Dates]</dd></div>
+      <div><dt>Tools</dt><dd>[SolidWorks, ...]</dd></div>
+    </dl>
+
+    <!-- Order: inverted pyramid. Summary and results first, technical detail last. -->
+    <div class="dsec">
+      <h4>Executive summary</h4>
+      <p class="lead">[One or two sentences: what the device does and who it protects.]</p>
+      <div class="media r-16x9"><div class="ph">[Finished prototype photo]</div></div>
+      <p class="caption">[Caption: what the reader is looking at]</p>
+    </div>
+
+    <div class="dsec">
+      <h4>Results &amp; outcomes</h4>
+      <ul>
+        <li>[Measured result, e.g. accuracy, grip force, response time]</li>
+        <li>[User feedback or test outcome]</li>
+        <li>[What did not work, and what you would change next]</li>
+      </ul>
+      <div class="gallery">
+        <figure><div class="media r-4x3"><div class="ph">[Test result or plot]</div></div><figcaption class="caption">[Caption]</figcaption></figure>
+        <figure><div class="media r-4x3"><div class="ph">[Testing or demo photo]</div></div><figcaption class="caption">[Caption]</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="dsec">
+      <h4>Experience, learnings &amp; skills</h4>
+      <ul>
+        <li>[I designed ...]</li>
+        <li>[I analyzed ...]</li>
+        <li>[I built and tested ...]</li>
+      </ul>
+      <ul class="tags"><li>[Skill]</li><li>[Skill]</li><li>[Skill]</li></ul>
+      <p style="margin-top:14px">[What you learned and how it made you a better engineer.]</p>
+    </div>
+
+    <div class="dsec">
+      <h4>Motivation</h4>
+      <p>[What was the objective? Who does it help? Why does it matter?]</p>
+      <p>[Constraints: team size, budget, timeline.]</p>
+    </div>
+
+    <div class="dsec">
+      <h4>Technical details</h4>
+
+      <h5>CAD models</h5>
+      <div class="gallery">
+        <figure><div class="media r-4x3"><div class="ph">[CAD isometric view]</div></div><figcaption class="caption">[Caption]</figcaption></figure>
+        <figure><div class="media r-4x3"><div class="ph">[Exploded or section view]</div></div><figcaption class="caption">[Caption]</figcaption></figure>
+      </div>
+
+      <h5>Engineering drawings</h5>
+      <div class="gallery">
+        <figure><div class="media r-4x3"><div class="ph">[Drawing 1: part name]</div></div><figcaption class="caption">[Caption: key dimensions]</figcaption></figure>
+        <figure><div class="media r-4x3"><div class="ph">[Drawing 2: assembly]</div></div><figcaption class="caption">[Caption]</figcaption></figure>
+      </div>
+
+      <h5>Bill of materials</h5>
+      <div class="table-scroll">
+        <table class="bom">
+          <thead><tr><th>Item</th><th>Qty</th><th>Supplier / part no.</th><th class="num">Cost</th></tr></thead>
+          <tbody>
+            <tr><td>[Part name]</td><td>[0]</td><td>[Supplier, part number]</td><td class="num">[$0.00]</td></tr>
+            <tr><td>[Part name]</td><td>[0]</td><td>[Supplier, part number]</td><td class="num">[$0.00]</td></tr>
+            <tr><td>[Part name]</td><td>[0]</td><td>[Supplier, part number]</td><td class="num">[$0.00]</td></tr>
+          </tbody>
+          <tfoot><tr><td colspan="3">Total</td><td class="num">[$0.00]</td></tr></tfoot>
+        </table>
+      </div>
+
+      <h5>Code samples</h5>
+      <!-- Keep to 15 to 30 lines. Delete this block if the project has no code. -->
+<pre class="code"><code>// [Paste a short, commented excerpt here]</code></pre>
+      <p class="caption">[One line on what the code does.] <a href="https://github.com/your-username/your-repo">Full code on GitHub</a></p>
+    </div>
+
+  </div>
+</dialog>
+
+<dialog class="proj" id="p-helping-hand" aria-labelledby="p-helping-hand-t">
+  <div class="dlg-head">
+    <h3 id="p-helping-hand-t">Helping Hand Project</h3>
+    <button class="dlg-close" data-close aria-label="Close project details">&times;</button>
+  </div>
+  <div class="dlg-body">
+
+    <dl class="meta">
+      <div><dt>Role</dt><dd>[Your role]</dd></div>
+      <div><dt>Team</dt><dd>[Team size]</dd></div>
+      <div><dt>Timeline</dt><dd>[Dates]</dd></div>
+      <div><dt>Tools</dt><dd>[SolidWorks, ...]</dd></div>
+    </dl>
+
+    <!-- Order: inverted pyramid. Summary and results first, technical detail last. -->
+    <div class="dsec">
+      <h4>Executive summary</h4>
+      <p class="lead">[One or two sentences: what you designed, fabricated and fit, and for whom.]</p>
+      <div class="media r-16x9"><div class="ph">[Finished prototype photo]</div></div>
+      <p class="caption">[Caption: what the reader is looking at]</p>
+    </div>
+
+    <div class="dsec">
+      <h4>Results &amp; outcomes</h4>
+      <ul>
+        <li>[Measured result, e.g. accuracy, grip force, response time]</li>
+        <li>[User feedback or test outcome]</li>
+        <li>[What did not work, and what you would change next]</li>
+      </ul>
+      <div class="gallery">
+        <figure><div class="media r-4x3"><div class="ph">[Test result or plot]</div></div><figcaption class="caption">[Caption]</figcaption></figure>
+        <figure><div class="media r-4x3"><div class="ph">[Testing or demo photo]</div></div><figcaption class="caption">[Caption]</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="dsec">
+      <h4>Experience, learnings &amp; skills</h4>
+      <ul>
+        <li>[I designed ...]</li>
+        <li>[I analyzed ...]</li>
+        <li>[I built and tested ...]</li>
+      </ul>
+      <ul class="tags"><li>[Skill]</li><li>[Skill]</li><li>[Skill]</li></ul>
+      <p style="margin-top:14px">[What you learned and how it made you a better engineer.]</p>
+    </div>
+
+    <div class="dsec">
+      <h4>Motivation</h4>
+      <p>[What was the objective? Who does it help? Why does it matter?]</p>
+      <p>[Constraints: team size, budget, timeline.]</p>
+    </div>
+
+    <div class="dsec">
+      <h4>Technical details</h4>
+
+      <h5>CAD models</h5>
+      <div class="gallery">
+        <figure><div class="media r-4x3"><div class="ph">[CAD isometric view]</div></div><figcaption class="caption">[Caption]</figcaption></figure>
+        <figure><div class="media r-4x3"><div class="ph">[Exploded or section view]</div></div><figcaption class="caption">[Caption]</figcaption></figure>
+      </div>
+
+      <h5>Engineering drawings</h5>
+      <div class="gallery">
+        <figure><div class="media r-4x3"><div class="ph">[Drawing 1: part name]</div></div><figcaption class="caption">[Caption: key dimensions]</figcaption></figure>
+        <figure><div class="media r-4x3"><div class="ph">[Drawing 2: assembly]</div></div><figcaption class="caption">[Caption]</figcaption></figure>
+      </div>
+
+      <h5>Bill of materials</h5>
+      <div class="table-scroll">
+        <table class="bom">
+          <thead><tr><th>Item</th><th>Qty</th><th>Supplier / part no.</th><th class="num">Cost</th></tr></thead>
+          <tbody>
+            <tr><td>[Part name]</td><td>[0]</td><td>[Supplier, part number]</td><td class="num">[$0.00]</td></tr>
+            <tr><td>[Part name]</td><td>[0]</td><td>[Supplier, part number]</td><td class="num">[$0.00]</td></tr>
+            <tr><td>[Part name]</td><td>[0]</td><td>[Supplier, part number]</td><td class="num">[$0.00]</td></tr>
+          </tbody>
+          <tfoot><tr><td colspan="3">Total</td><td class="num">[$0.00]</td></tr></tfoot>
+        </table>
+      </div>
+
+      <h5>Code samples</h5>
+      <!-- Keep to 15 to 30 lines. Delete this block if the project has no code. -->
+<pre class="code"><code>// [Paste a short, commented excerpt here]</code></pre>
+      <p class="caption">[One line on what the code does.] <a href="https://github.com/your-username/your-repo">Full code on GitHub</a></p>
+    </div>
+
+  </div>
+</dialog>
+
+<dialog class="proj" id="p-pulse-oximeter" aria-labelledby="p-pulse-oximeter-t">
+  <div class="dlg-head">
+    <h3 id="p-pulse-oximeter-t">Pulse Oximeter</h3>
+    <button class="dlg-close" data-close aria-label="Close project details">&times;</button>
+  </div>
+  <div class="dlg-body">
+
+    <dl class="meta">
+      <div><dt>Role</dt><dd>[Your role]</dd></div>
+      <div><dt>Team</dt><dd>[Team size]</dd></div>
+      <div><dt>Timeline</dt><dd>[Dates]</dd></div>
+      <div><dt>Tools</dt><dd>[SolidWorks, ...]</dd></div>
+    </dl>
+
+    <!-- Order: inverted pyramid. Summary and results first, technical detail last. -->
+    <div class="dsec">
+      <h4>Executive summary</h4>
+      <p class="lead">[One or two sentences: what it measures and how it performed.]</p>
+      <div class="media r-16x9"><div class="ph">[Finished prototype photo]</div></div>
+      <p class="caption">[Caption: what the reader is looking at]</p>
+    </div>
+
+    <div class="dsec">
+      <h4>Results &amp; outcomes</h4>
+      <ul>
+        <li>[Measured result, e.g. accuracy, grip force, response time]</li>
+        <li>[User feedback or test outcome]</li>
+        <li>[What did not work, and what you would change next]</li>
+      </ul>
+      <div class="gallery">
+        <figure><div class="media r-4x3"><div class="ph">[Test result or plot]</div></div><figcaption class="caption">[Caption]</figcaption></figure>
+        <figure><div class="media r-4x3"><div class="ph">[Testing or demo photo]</div></div><figcaption class="caption">[Caption]</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="dsec">
+      <h4>Experience, learnings &amp; skills</h4>
+      <ul>
+        <li>[I designed ...]</li>
+        <li>[I analyzed ...]</li>
+        <li>[I built and tested ...]</li>
+      </ul>
+      <ul class="tags"><li>[Skill]</li><li>[Skill]</li><li>[Skill]</li></ul>
+      <p style="margin-top:14px">[What you learned and how it made you a better engineer.]</p>
+    </div>
+
+    <div class="dsec">
+      <h4>Motivation</h4>
+      <p>[What was the objective? Who does it help? Why does it matter?]</p>
+      <p>[Constraints: team size, budget, timeline.]</p>
+    </div>
+
+    <div class="dsec">
+      <h4>Technical details</h4>
+
+      <h5>CAD models</h5>
+      <div class="gallery">
+        <figure><div class="media r-4x3"><div class="ph">[CAD isometric view]</div></div><figcaption class="caption">[Caption]</figcaption></figure>
+        <figure><div class="media r-4x3"><div class="ph">[Exploded or section view]</div></div><figcaption class="caption">[Caption]</figcaption></figure>
+      </div>
+
+      <h5>Engineering drawings</h5>
+      <div class="gallery">
+        <figure><div class="media r-4x3"><div class="ph">[Drawing 1: part name]</div></div><figcaption class="caption">[Caption: key dimensions]</figcaption></figure>
+        <figure><div class="media r-4x3"><div class="ph">[Drawing 2: assembly]</div></div><figcaption class="caption">[Caption]</figcaption></figure>
+      </div>
+
+      <h5>Bill of materials</h5>
+      <div class="table-scroll">
+        <table class="bom">
+          <thead><tr><th>Item</th><th>Qty</th><th>Supplier / part no.</th><th class="num">Cost</th></tr></thead>
+          <tbody>
+            <tr><td>[Part name]</td><td>[0]</td><td>[Supplier, part number]</td><td class="num">[$0.00]</td></tr>
+            <tr><td>[Part name]</td><td>[0]</td><td>[Supplier, part number]</td><td class="num">[$0.00]</td></tr>
+            <tr><td>[Part name]</td><td>[0]</td><td>[Supplier, part number]</td><td class="num">[$0.00]</td></tr>
+          </tbody>
+          <tfoot><tr><td colspan="3">Total</td><td class="num">[$0.00]</td></tr></tfoot>
+        </table>
+      </div>
+
+      <h5>Code samples</h5>
+      <!-- Keep to 15 to 30 lines. Delete this block if the project has no code. -->
+<pre class="code"><code>// [Paste a short, commented excerpt here]</code></pre>
+      <p class="caption">[One line on what the code does.] <a href="https://github.com/your-username/your-repo">Full code on GitHub</a></p>
+    </div>
+
+  </div>
+</dialog>
+
+<dialog class="proj" id="p-racket-holder" aria-labelledby="p-racket-holder-t">
+  <div class="dlg-head">
+    <h3 id="p-racket-holder-t">Hands-Free Racket Holder</h3>
+    <button class="dlg-close" data-close aria-label="Close project details">&times;</button>
+  </div>
+  <div class="dlg-body">
+
+    <dl class="meta">
+      <div><dt>Role</dt><dd>[Your role]</dd></div>
+      <div><dt>Team</dt><dd>[Team size]</dd></div>
+      <div><dt>Timeline</dt><dd>[Dates]</dd></div>
+      <div><dt>Tools</dt><dd>[SolidWorks, ...]</dd></div>
+    </dl>
+
+    <!-- Order: inverted pyramid. Summary and results first, technical detail last. -->
+    <div class="dsec">
+      <h4>Executive summary</h4>
+      <p class="lead">[One or two sentences: what it is, who it helps, and what you designed.]</p>
+      <div class="media r-16x9"><div class="ph">[Finished prototype photo]</div></div>
+      <p class="caption">[Caption: what the reader is looking at]</p>
+    </div>
+
+    <div class="dsec">
+      <h4>Results &amp; outcomes</h4>
+      <ul>
+        <li>[Measured result, e.g. accuracy, grip force, response time]</li>
+        <li>[User feedback or test outcome]</li>
+        <li>[What did not work, and what you would change next]</li>
+      </ul>
+      <div class="gallery">
+        <figure><div class="media r-4x3"><div class="ph">[Test result or plot]</div></div><figcaption class="caption">[Caption]</figcaption></figure>
+        <figure><div class="media r-4x3"><div class="ph">[Testing or demo photo]</div></div><figcaption class="caption">[Caption]</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="dsec">
+      <h4>Experience, learnings &amp; skills</h4>
+      <ul>
+        <li>[I designed ...]</li>
+        <li>[I analyzed ...]</li>
+        <li>[I built and tested ...]</li>
+      </ul>
+      <ul class="tags"><li>[Skill]</li><li>[Skill]</li><li>[Skill]</li></ul>
+      <p style="margin-top:14px">[What you learned and how it made you a better engineer.]</p>
+    </div>
+
+    <div class="dsec">
+      <h4>Motivation</h4>
+      <p>[What was the objective? Who does it help? Why does it matter?]</p>
+      <p>[Constraints: team size, budget, timeline.]</p>
+    </div>
+
+    <div class="dsec">
+      <h4>Technical details</h4>
+
+      <h5>CAD models</h5>
+      <div class="gallery">
+        <figure><div class="media r-4x3"><div class="ph">[CAD isometric view]</div></div><figcaption class="caption">[Caption]</figcaption></figure>
+        <figure><div class="media r-4x3"><div class="ph">[Exploded or section view]</div></div><figcaption class="caption">[Caption]</figcaption></figure>
+      </div>
+
+      <h5>Engineering drawings</h5>
+      <div class="gallery">
+        <figure><div class="media r-4x3"><div class="ph">[Drawing 1: part name]</div></div><figcaption class="caption">[Caption: key dimensions]</figcaption></figure>
+        <figure><div class="media r-4x3"><div class="ph">[Drawing 2: assembly]</div></div><figcaption class="caption">[Caption]</figcaption></figure>
+      </div>
+
+      <h5>Bill of materials</h5>
+      <div class="table-scroll">
+        <table class="bom">
+          <thead><tr><th>Item</th><th>Qty</th><th>Supplier / part no.</th><th class="num">Cost</th></tr></thead>
+          <tbody>
+            <tr><td>[Part name]</td><td>[0]</td><td>[Supplier, part number]</td><td class="num">[$0.00]</td></tr>
+            <tr><td>[Part name]</td><td>[0]</td><td>[Supplier, part number]</td><td class="num">[$0.00]</td></tr>
+            <tr><td>[Part name]</td><td>[0]</td><td>[Supplier, part number]</td><td class="num">[$0.00]</td></tr>
+          </tbody>
+          <tfoot><tr><td colspan="3">Total</td><td class="num">[$0.00]</td></tr></tfoot>
+        </table>
+      </div>
+
+      <h5>Code samples</h5>
+      <!-- Keep to 15 to 30 lines. Delete this block if the project has no code. -->
+<pre class="code"><code>// [Paste a short, commented excerpt here]</code></pre>
+      <p class="caption">[One line on what the code does.] <a href="https://github.com/your-username/your-repo">Full code on GitHub</a></p>
+    </div>
+
+  </div>
+</dialog>
+
+<dialog class="proj" id="p-pen-plotter" aria-labelledby="p-pen-plotter-t">
+  <div class="dlg-head">
+    <h3 id="p-pen-plotter-t">Painting Pen-Plotter for Children with Upper-Limb Differences</h3>
+    <button class="dlg-close" data-close aria-label="Close project details">&times;</button>
+  </div>
+  <div class="dlg-body">
+
+    <dl class="meta">
+      <div><dt>Role</dt><dd>[Your role]</dd></div>
+      <div><dt>Team</dt><dd>[Team size]</dd></div>
+      <div><dt>Timeline</dt><dd>[Dates]</dd></div>
+      <div><dt>Tools</dt><dd>[SolidWorks, ...]</dd></div>
+    </dl>
+
+    <!-- Order: inverted pyramid. Summary and results first, technical detail last. -->
+    <div class="dsec">
+      <h4>Executive summary</h4>
+      <p class="lead">[One or two sentences: what it does and who it helps.]</p>
+      <div class="media r-16x9"><div class="ph">[Finished prototype photo]</div></div>
+      <p class="caption">[Caption: what the reader is looking at]</p>
+    </div>
+
+    <div class="dsec">
+      <h4>Results &amp; outcomes</h4>
+      <ul>
+        <li>[Measured result, e.g. accuracy, grip force, response time]</li>
+        <li>[User feedback or test outcome]</li>
+        <li>[What did not work, and what you would change next]</li>
+      </ul>
+      <div class="gallery">
+        <figure><div class="media r-4x3"><div class="ph">[Test result or plot]</div></div><figcaption class="caption">[Caption]</figcaption></figure>
+        <figure><div class="media r-4x3"><div class="ph">[Testing or demo photo]</div></div><figcaption class="caption">[Caption]</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="dsec">
+      <h4>Experience, learnings &amp; skills</h4>
+      <ul>
+        <li>[I designed ...]</li>
+        <li>[I analyzed ...]</li>
+        <li>[I built and tested ...]</li>
+      </ul>
+      <ul class="tags"><li>[Skill]</li><li>[Skill]</li><li>[Skill]</li></ul>
+      <p style="margin-top:14px">[What you learned and how it made you a better engineer.]</p>
+    </div>
+
+    <div class="dsec">
+      <h4>Motivation</h4>
+      <p>[What was the objective? Who does it help? Why does it matter?]</p>
+      <p>[Constraints: team size, budget, timeline.]</p>
+    </div>
+
+    <div class="dsec">
+      <h4>Technical details</h4>
+
+      <h5>CAD models</h5>
+      <div class="gallery">
+        <figure><div class="media r-4x3"><div class="ph">[CAD isometric view]</div></div><figcaption class="caption">[Caption]</figcaption></figure>
+        <figure><div class="media r-4x3"><div class="ph">[Exploded or section view]</div></div><figcaption class="caption">[Caption]</figcaption></figure>
+      </div>
+
+      <h5>Engineering drawings</h5>
+      <div class="gallery">
+        <figure><div class="media r-4x3"><div class="ph">[Drawing 1: part name]</div></div><figcaption class="caption">[Caption: key dimensions]</figcaption></figure>
+        <figure><div class="media r-4x3"><div class="ph">[Drawing 2: assembly]</div></div><figcaption class="caption">[Caption]</figcaption></figure>
+      </div>
+
+      <h5>Bill of materials</h5>
+      <div class="table-scroll">
+        <table class="bom">
+          <thead><tr><th>Item</th><th>Qty</th><th>Supplier / part no.</th><th class="num">Cost</th></tr></thead>
+          <tbody>
+            <tr><td>[Part name]</td><td>[0]</td><td>[Supplier, part number]</td><td class="num">[$0.00]</td></tr>
+            <tr><td>[Part name]</td><td>[0]</td><td>[Supplier, part number]</td><td class="num">[$0.00]</td></tr>
+            <tr><td>[Part name]</td><td>[0]</td><td>[Supplier, part number]</td><td class="num">[$0.00]</td></tr>
+          </tbody>
+          <tfoot><tr><td colspan="3">Total</td><td class="num">[$0.00]</td></tr></tfoot>
+        </table>
+      </div>
+
+      <h5>Code samples</h5>
+      <!-- Keep to 15 to 30 lines. Delete this block if the project has no code. -->
+<pre class="code"><code>// [Paste a short, commented excerpt here]</code></pre>
+      <p class="caption">[One line on what the code does.] <a href="https://github.com/your-username/your-repo">Full code on GitHub</a></p>
+    </div>
+
+  </div>
+</dialog>
+
+
+<script src="js/main.js"></script>
+</body>
+</html>
